@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Rental Tracking System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <nav class="rail">
+    <div class="logo">R</div>
+    <button data-view="ops" class="on"><svg viewBox="0 0 24 24"><path d="M3 13h8V3H3zM13 21h8V11h-8zM3 21h8v-6H3zM13 9h8V3h-8z"/></svg>Ops</button>
+    <button data-view="alerts"><svg viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg>Alert</button>
+    <button data-view="util"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l4-5 3 3 5-7"/></svg>Util</button>
+    <button data-view="rentals"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Check</button>
+    <button data-view="anom"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3zM12 9v5M12 17h.01"/></svg>Anom</button>
+    <button data-view="fc"><svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 3 6-9M17 5h4v4"/></svg>Fcst</button>
+    <button data-view="redep"><svg viewBox="0 0 24 24"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>Move</button>
+  </nav>
+
+  <div>
+    <header class="head">
+      <div>
+        <h1>Fleet Operations</h1>
+        <div class="sub" id="sub">connecting…</div>
+      </div>
+      <div class="clock">
+        <button class="ctl" id="back">&laquo;</button>
+        <div class="date" id="date">—</div>
+        <button class="ctl" id="fwd">&raquo;</button>
+        <button class="ctl play" id="play">Play</button>
+        <select class="ctl" id="speed">
+          <option value="2000" selected>1 day / 2s</option>
+          <option value="1000">1 day / 1s</option>
+          <option value="350">Fast</option>
+        </select>
+        <div class="bar"><i id="prog"></i></div>
+      </div>
+    </header>
+    <main id="main"><div class="empty">Loading…</div></main>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
